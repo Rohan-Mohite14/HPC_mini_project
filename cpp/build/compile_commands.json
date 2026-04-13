@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/build",
+  "command": "/opt/homebrew/bin/g++-15   -O3 -DNDEBUG -std=c++17 -arch arm64 -O2 -Wall -Wextra -fopenmp -o CMakeFiles/maze_solver.dir/main.cpp.o -c /Users/rohan/Desktop/Project/ParallelMaze/cpp/main.cpp",
+  "file": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/main.cpp",
+  "output": "CMakeFiles/maze_solver.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/build",
+  "command": "/opt/homebrew/bin/g++-15   -O3 -DNDEBUG -std=c++17 -arch arm64 -O2 -Wall -Wextra -fopenmp -o CMakeFiles/maze_solver.dir/maze.cpp.o -c /Users/rohan/Desktop/Project/ParallelMaze/cpp/maze.cpp",
+  "file": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/maze.cpp",
+  "output": "CMakeFiles/maze_solver.dir/maze.cpp.o"
+},
+{
+  "directory": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/build",
+  "command": "/opt/homebrew/bin/g++-15   -O3 -DNDEBUG -std=c++17 -arch arm64 -O2 -Wall -Wextra -fopenmp -o CMakeFiles/maze_solver.dir/bfs_sequential.cpp.o -c /Users/rohan/Desktop/Project/ParallelMaze/cpp/bfs_sequential.cpp",
+  "file": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/bfs_sequential.cpp",
+  "output": "CMakeFiles/maze_solver.dir/bfs_sequential.cpp.o"
+},
+{
+  "directory": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/build",
+  "command": "/opt/homebrew/bin/g++-15   -O3 -DNDEBUG -std=c++17 -arch arm64 -O2 -Wall -Wextra -fopenmp -o CMakeFiles/maze_solver.dir/bfs_parallel.cpp.o -c /Users/rohan/Desktop/Project/ParallelMaze/cpp/bfs_parallel.cpp",
+  "file": "/Users/rohan/Desktop/Project/ParallelMaze/cpp/bfs_parallel.cpp",
+  "output": "CMakeFiles/maze_solver.dir/bfs_parallel.cpp.o"
+}
+]
